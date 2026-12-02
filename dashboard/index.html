@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MandatePay — On-chain Settlement Dashboard (HSK testnet)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>MandatePay — Settlement Dashboard</h1>
+  <p class="sub">HSK Chain testnet (chain 133) &middot; HSPGateway
+    <code title="0x5CdB3ba0Cea97379B3A0de33DD136907b60e4f4E">0x5CdB…b60e4f4E</code>
+    &middot; token: mock tUSDC
+    <code title="0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF">0xA72e…CEAAF</code></p>
+  <p id="source-banner" class="banner loading">Loading on-chain data…</p>
+</header>
+
+<main>
+  <section id="summary" class="cards">
+    <div class="card"><h2>Settlement receipts</h2><p class="big" id="stat-receipts">–</p><p class="muted">SettlementReceipt events, block <span id="stat-from">–</span> → <span id="stat-latest">–</span></p></div>
+    <div class="card"><h2>Recurring executions</h2><p class="big" id="stat-recurring">–</p><p class="muted">RecurringExecuted events (same mandate, repeated executions)</p></div>
+    <div class="card"><h2>Buyer daily spent</h2><p class="big" id="stat-daily">–</p><p class="muted">today (chain day <span id="stat-day">–</span>) &middot; demo day 26 Nov 2026: <span id="stat-daily-demo">–</span> / cap <span id="stat-cap">–</span> tUSDC</p></div>
+    <div class="card"><h2>Buyer balance</h2><p class="big" id="stat-buyer-bal">–</p><p class="muted">tUSDC &middot; cap per tx <span id="stat-per-tx">–</span> tUSDC</p></div>
+  </section>
+
+  <section>
+    <h2>Settlement history — read from the chain</h2>
+    <p class="muted">Every row is one <code>SettlementReceipt</code> event emitted by the
+      HSPGateway contract, cross-checked against the on-chain
+      <code>receipts(mandateHash)</code> record. Click a tx hash to open it in the
+      HSK explorer. Recurring mandates share one mandateHash across executions —
+      the receipts mapping keeps only the <em>latest</em> execution, the event log
+      keeps the full history.</p>
+    <table id="settlements">
+      <thead><tr><th>#</th><th>Block</th><th>Time (UTC)</th><th>Payee (seller)</th><th>Amount</th><th>Mandate hash</th><th>Receipt on-chain</th><th>Tx</th></tr></thead>
+      <tbody><tr><td colspan="8">Loading…</td></tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Balances — tUSDC (eth_call balanceOf)</h2>
+    <table id="balances">
+      <thead><tr><th>Agent</th><th>Address</th><th>Balance (tUSDC)</th></tr></thead>
+      <tbody><tr><td colspan="3">Loading…</td></tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Buyer policy (agent/policy.json)</h2>
+    <p class="muted">The policy the buyer agent enforces <em>before</em> signing a mandate —
+      and the Gateway enforces again on-chain (daily cap, expiry, nonce).</p>
+    <ul id="policy-list"><li>Loading…</li></ul>
+  </section>
+
+  <section class="honesty">
+    <h2>Honesty panel — read this before judging</h2>
+    <ul>
+      <li><strong>Mock token.</strong> Settlements use mock tUSDC
+        (<code>0xA72e…CEAAF</code>), a test ERC-20 we deployed ourselves. Real HSK
+        testnet USDC (<code>0x8FE3…F53c6</code>) exists on-chain but has no public
+        faucet, so no testnet USDC could be obtained. The Gateway is
+        token-agnostic — switching is a one-line config change.</li>
+      <li><strong>Self-implemented Gateway.</strong> HSPGateway is our own
+        implementation of the HSP model (mandate → verify → execute → receipt)
+        built from HashKey's public description of HSP. The official hosted
+        Gateway / QA MCP (<code>mcp-qa.hashkeymerchant.com</code>) requires an IP
+        allowlist from HSP Operations and could not be used yet.</li>
+      <li><strong>Real testnet transactions.</strong> Every row above is a real
+        HSK testnet transaction (hash + explorer link), not a simulation. The
+        demo that produced them ran 26 Nov 2026, 15/15 checks passed.</li>
+      <li><strong>Data source.</strong> <span id="source-note">Live RPC if reachable,
+        otherwise the labelled on-chain snapshot in <code>data.json</code>.</span>
+        Nothing on this page is invented: if the RPC is unreachable the page
+        says so and shows the snapshot time instead of pretending to be live.
+        Refresh the snapshot with <code>node dashboard/fetch-data.mjs</code>.</li>
+    </ul>
+    <p class="muted">Verify it yourself — see <a href="../docs/HSP-PROTOCOL.md">docs/HSP-PROTOCOL.md</a>
+      § “How a judge can verify this” for the exact RPC calls.</p>
+  </section>
+</main>
+
+<footer>
+  <p class="muted">MandatePay — HSK Chain Horizon · Seoul, Track 2: Agent Payments.
+  Dashboard is a static page (no backend, no build step). Source:
+  <code>dashboard/</code> in the project repo.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

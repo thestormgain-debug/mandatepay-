@@ -1,0 +1,154 @@
+{
+  "runId": "brief-2026-12-02",
+  "network": "testnet",
+  "chainId": 133,
+  "gateway": "0x5CdB3ba0Cea97379B3A0de33DD136907b60e4f4E",
+  "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+  "dailySpentBefore": "0.0",
+  "balancesBefore": {
+    "buyer": "10.0",
+    "datafeed": "0.7",
+    "newsagent": "0.3",
+    "analyst": "0.5"
+  },
+  "purchases": [
+    {
+      "seller": "datafeed",
+      "amount": "0.1",
+      "txHash": "0x95468dd5fa795195e5bf1af2b1979604a76a68de840187a913c6173b6679dded",
+      "blockNumber": 36514822,
+      "mandateHash": "0xd8ff9969ec4f76ce853446c856d10d1ceec6ad31c39d99ec69b03f92b8bb69ed",
+      "payloadSource": "CoinGecko public API (live)",
+      "payload": {
+        "source": "CoinGecko public API (live)",
+        "fetchedAt": "2026-12-02T12:58:22.034Z",
+        "assets": [
+          {
+            "id": "bitcoin",
+            "usd": 59967,
+            "change24hPct": -2.06
+          },
+          {
+            "id": "ethereum",
+            "usd": 1683.24,
+            "change24hPct": -2.02
+          }
+        ]
+      }
+    },
+    {
+      "seller": "newsagent",
+      "amount": "0.15",
+      "txHash": "0xd5be49222ff3d9e8773b3e3e6ccd5794281360b18758549181c846c6049faadf",
+      "blockNumber": 36514825,
+      "mandateHash": "0x9bf32d3030132ffffbd93ac6650bb2d8ca4ce899466a3364cb97d8351d4e4815",
+      "payloadSource": "RSS live (www.coindesk.com)",
+      "payload": {
+        "source": "RSS live (www.coindesk.com)",
+        "fetchedAt": "2026-12-02T12:58:29.555Z",
+        "headlines": [
+          {
+            "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+            "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"
+          },
+          {
+            "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+            "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one"
+          },
+          {
+            "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+            "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+          }
+        ]
+      }
+    },
+    {
+      "seller": "analyst",
+      "amount": "0.25",
+      "txHash": "0x896c4788a135dfc479b2c564f88103c9261c196425dbe42da90f4055e539c81c",
+      "blockNumber": 36514829,
+      "mandateHash": "0xbda03d2b9f9ad5fe8e0e2e4e77ee30f347936a910cb18b30c1504842d50f5004",
+      "payloadSource": "Template-generated analysis from the live price snapshot (not financial advice)",
+      "payload": {
+        "source": "Template-generated analysis from the live price snapshot (not financial advice)",
+        "fetchedAt": "2026-12-02T12:58:36.967Z",
+        "note": "Bitcoin is down 2.08% over 24h at $59,948, while Ethereum is down 2.05% at $1,682.06. With both majors moving the same direction, short-term momentum reads as risk-on; a morning brief reader should watch whether BTC holds above the $60k psychological level before adding exposure. Basis: CoinGecko public API (live)."
+      }
+    }
+  ],
+  "rejections": {
+    "dailyCap": {
+      "attemptedAmount": "4.60",
+      "dailySpentBefore": "0.5",
+      "dailyCap": "5.00",
+      "verifyReason": "daily cap exceeded",
+      "settleReverted": true
+    },
+    "expired": {
+      "verifyReason": "expired",
+      "settleReverted": true
+    }
+  },
+  "recurring": {
+    "payee": "datafeed",
+    "amount": "0.10",
+    "maxExecutions": 7,
+    "intervalSeconds": 10,
+    "executions": 2,
+    "txHashes": [
+      "0x70a6de11b36166fdaed335f698ef83617bc9f2e9c4969c3a6302dc3e33e9c599",
+      "0x1f3bd1313741a555f613d1272c878363a98549cde7c878d2a5d2f2961a8cdd6d"
+    ]
+  },
+  "brief": {
+    "runId": "brief-2026-12-02",
+    "generatedAt": "2026-12-02T12:59:08.335Z",
+    "sections": {
+      "prices": {
+        "source": "CoinGecko public API (live)",
+        "fetchedAt": "2026-12-02T12:58:22.034Z",
+        "assets": [
+          {
+            "id": "bitcoin",
+            "usd": 59967,
+            "change24hPct": -2.06
+          },
+          {
+            "id": "ethereum",
+            "usd": 1683.24,
+            "change24hPct": -2.02
+          }
+        ]
+      },
+      "headlines": {
+        "source": "RSS live (www.coindesk.com)",
+        "fetchedAt": "2026-12-02T12:58:29.555Z",
+        "headlines": [
+          {
+            "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+            "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"
+          },
+          {
+            "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+            "link": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one"
+          },
+          {
+            "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+            "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+          }
+        ]
+      },
+      "analysis": {
+        "source": "Template-generated analysis from the live price snapshot (not financial advice)",
+        "fetchedAt": "2026-12-02T12:58:36.967Z",
+        "note": "Bitcoin is down 2.08% over 24h at $59,948, while Ethereum is down 2.05% at $1,682.06. With both majors moving the same direction, short-term momentum reads as risk-on; a morning brief reader should watch whether BTC holds above the $60k psychological level before adding exposure. Basis: CoinGecko public API (live)."
+      }
+    }
+  },
+  "balances": {
+    "buyer": "9.3",
+    "datafeed": "1.0",
+    "newsagent": "0.45",
+    "analyst": "0.75"
+  }
+}

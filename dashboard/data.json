@@ -1,0 +1,418 @@
+{
+  "generatedAt": "2026-12-02T13:00:01.352Z",
+  "generatedAtWib": "2026-12-02 20:00:01 WIB",
+  "source": "HSK testnet RPC (read-only eth_getLogs + eth_call)",
+  "rpc": "https://testnet.hsk.xyz",
+  "chainId": 133,
+  "explorer": "https://explorer.hsk.xyz",
+  "gateway": "0x5CdB3ba0Cea97379B3A0de33DD136907b60e4f4E",
+  "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+  "tokenName": "Test USDC",
+  "tokenSymbol": "tUSDC",
+  "tokenDecimals": 6,
+  "fromBlock": 36254519,
+  "latestBlock": 36514852,
+  "latestBlockTimestamp": 1796216360,
+  "chainDay": 20789,
+  "demoDay": 20783,
+  "counts": {
+    "settlementReceiptEvents": 16,
+    "recurringExecutedEvents": 6
+  },
+  "settlements": [
+    {
+      "mandateHash": "0x3fbc54bd72132aa3072c158fb7c2e5b0cd755866994a62e2a9f2f1817a8fb509",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695694,
+      "blockNumber": 36254519,
+      "txHash": "0xe0d26250819ae99a1ce6c2d7251499e7b6ec382fc516715de92a764b821d2c23",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254519,
+        "timestamp": 1795695694,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0x4f38c017492205552fe0ab13b30b62fedaff434dd64101498aa1f16a121a8470",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695756,
+      "blockNumber": 36254550,
+      "txHash": "0x85c6a99e433a29f099a8f77a72ee125262c23ace6e845c9b60c8762ab7c8d4c2",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254550,
+        "timestamp": 1795695756,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0x9aedd88afaf7bb6522cf6daa1dd4fe3cd36ce979c84ccc1187d054640e83be7c",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x132fBc8DdC69aDDCE2C6C818a4e4F266afb2d9B0",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.15",
+      "timestamp": 1795695764,
+      "blockNumber": 36254554,
+      "txHash": "0xff91fd214cdff04a151f8c46de93edb4775eb8402fdcf7ea888d3f40a53d5804",
+      "receiptOnChain": {
+        "amount": "0.15",
+        "blockNumber": 36254554,
+        "timestamp": 1795695764,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0x4c2d7ce75e862fa0fec4bdb43581efe72e8a21f19ea8dfe9980a322a308b5ae6",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x36e590385deD94E77765007E4ebdcFE991569B76",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.25",
+      "timestamp": 1795695772,
+      "blockNumber": 36254558,
+      "txHash": "0x4708fe9428ecda0cfe59a598f09adaaf6c00d9cdb16dc7400de40faba3047fd4",
+      "receiptOnChain": {
+        "amount": "0.25",
+        "blockNumber": 36254558,
+        "timestamp": 1795695772,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0x44f10f814f100d2f1475cc6643491573c306aa48ea47a367b7bb52b7eb7cb48c",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695782,
+      "blockNumber": 36254563,
+      "txHash": "0x85bec3aee0f4643d601b45840bde39af97c4b2b43a97a818f7cb6949da71f278",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254574,
+        "timestamp": 1795695804,
+        "executionIndex": 2,
+        "matchesEvent": false
+      },
+      "recurringExecutionsOnChain": 2
+    },
+    {
+      "mandateHash": "0x44f10f814f100d2f1475cc6643491573c306aa48ea47a367b7bb52b7eb7cb48c",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695804,
+      "blockNumber": 36254574,
+      "txHash": "0x12f169bea6f5089bf7d8c96669b3568546d2aa5dcd0665e96f180684dcf9846e",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254574,
+        "timestamp": 1795695804,
+        "executionIndex": 2,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 2
+    },
+    {
+      "mandateHash": "0xe09ab59f2782e88c17208d600af72b40c8838b4fd39142be92f37bc7ac37607c",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695866,
+      "blockNumber": 36254605,
+      "txHash": "0x57867ace9878d315ec20d5d85fbc2497b2696eb6e1b37c851e9e0ca08d23326a",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254605,
+        "timestamp": 1795695866,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0xe844308d1fbec096a76d5536b1dff31f4fd40b3100e1b58fe371e87c76f7b47f",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x132fBc8DdC69aDDCE2C6C818a4e4F266afb2d9B0",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.15",
+      "timestamp": 1795695874,
+      "blockNumber": 36254609,
+      "txHash": "0x8f450a07d5bde59c91a545591c9b57baae4afd6bd1e4b3c6007d980d0e23337b",
+      "receiptOnChain": {
+        "amount": "0.15",
+        "blockNumber": 36254609,
+        "timestamp": 1795695874,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0xfbc41dadcff95f5b506e066bbe18e6af772e0dda93a69dbf5c4ab828cf081bf7",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x36e590385deD94E77765007E4ebdcFE991569B76",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.25",
+      "timestamp": 1795695882,
+      "blockNumber": 36254613,
+      "txHash": "0x3aea6c18b7cbf92ae15bdad65deb10c6824e3b5b6caad88fcc60bd73806bdc4e",
+      "receiptOnChain": {
+        "amount": "0.25",
+        "blockNumber": 36254613,
+        "timestamp": 1795695882,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0xbdef66ceae4fdca2b5146350a1e7fa754f4749b741a0bbd3ec5a5e044155053f",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695894,
+      "blockNumber": 36254619,
+      "txHash": "0x8f72e17becdc821d5b3b2cf057229a5cab603eb31bb65b027b5a7cdb4d90bc4a",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254630,
+        "timestamp": 1795695916,
+        "executionIndex": 2,
+        "matchesEvent": false
+      },
+      "recurringExecutionsOnChain": 2
+    },
+    {
+      "mandateHash": "0xbdef66ceae4fdca2b5146350a1e7fa754f4749b741a0bbd3ec5a5e044155053f",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1795695916,
+      "blockNumber": 36254630,
+      "txHash": "0x8c5525cc782d35e339393839793615bc323a088dd12bdaf96ddaffbb88218f79",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36254630,
+        "timestamp": 1795695916,
+        "executionIndex": 2,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 2
+    },
+    {
+      "mandateHash": "0xd8ff9969ec4f76ce853446c856d10d1ceec6ad31c39d99ec69b03f92b8bb69ed",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1796216300,
+      "blockNumber": 36514822,
+      "txHash": "0x95468dd5fa795195e5bf1af2b1979604a76a68de840187a913c6173b6679dded",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36514822,
+        "timestamp": 1796216300,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0x9bf32d3030132ffffbd93ac6650bb2d8ca4ce899466a3364cb97d8351d4e4815",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x132fBc8DdC69aDDCE2C6C818a4e4F266afb2d9B0",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.15",
+      "timestamp": 1796216306,
+      "blockNumber": 36514825,
+      "txHash": "0xd5be49222ff3d9e8773b3e3e6ccd5794281360b18758549181c846c6049faadf",
+      "receiptOnChain": {
+        "amount": "0.15",
+        "blockNumber": 36514825,
+        "timestamp": 1796216306,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0xbda03d2b9f9ad5fe8e0e2e4e77ee30f347936a910cb18b30c1504842d50f5004",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x36e590385deD94E77765007E4ebdcFE991569B76",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.25",
+      "timestamp": 1796216314,
+      "blockNumber": 36514829,
+      "txHash": "0x896c4788a135dfc479b2c564f88103c9261c196425dbe42da90f4055e539c81c",
+      "receiptOnChain": {
+        "amount": "0.25",
+        "blockNumber": 36514829,
+        "timestamp": 1796216314,
+        "executionIndex": 0,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 0
+    },
+    {
+      "mandateHash": "0x2cddcf27ce8e0a9bca29ef985a0adb66bd1723f1a2c1b88f98314483b5c56a7b",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1796216324,
+      "blockNumber": 36514834,
+      "txHash": "0x70a6de11b36166fdaed335f698ef83617bc9f2e9c4969c3a6302dc3e33e9c599",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36514845,
+        "timestamp": 1796216346,
+        "executionIndex": 2,
+        "matchesEvent": false
+      },
+      "recurringExecutionsOnChain": 2
+    },
+    {
+      "mandateHash": "0x2cddcf27ce8e0a9bca29ef985a0adb66bd1723f1a2c1b88f98314483b5c56a7b",
+      "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+      "amount": "0.1",
+      "timestamp": 1796216346,
+      "blockNumber": 36514845,
+      "txHash": "0x1f3bd1313741a555f613d1272c878363a98549cde7c878d2a5d2f2961a8cdd6d",
+      "receiptOnChain": {
+        "amount": "0.1",
+        "blockNumber": 36514845,
+        "timestamp": 1796216346,
+        "executionIndex": 2,
+        "matchesEvent": true
+      },
+      "recurringExecutionsOnChain": 2
+    }
+  ],
+  "recurringExecuted": [
+    {
+      "blockNumber": 36254563,
+      "txHash": "0x85bec3aee0f4643d601b45840bde39af97c4b2b43a97a818f7cb6949da71f278",
+      "mandateHash": "0x44f10f814f100d2f1475cc6643491573c306aa48ea47a367b7bb52b7eb7cb48c"
+    },
+    {
+      "blockNumber": 36254574,
+      "txHash": "0x12f169bea6f5089bf7d8c96669b3568546d2aa5dcd0665e96f180684dcf9846e",
+      "mandateHash": "0x44f10f814f100d2f1475cc6643491573c306aa48ea47a367b7bb52b7eb7cb48c"
+    },
+    {
+      "blockNumber": 36254619,
+      "txHash": "0x8f72e17becdc821d5b3b2cf057229a5cab603eb31bb65b027b5a7cdb4d90bc4a",
+      "mandateHash": "0xbdef66ceae4fdca2b5146350a1e7fa754f4749b741a0bbd3ec5a5e044155053f"
+    },
+    {
+      "blockNumber": 36254630,
+      "txHash": "0x8c5525cc782d35e339393839793615bc323a088dd12bdaf96ddaffbb88218f79",
+      "mandateHash": "0xbdef66ceae4fdca2b5146350a1e7fa754f4749b741a0bbd3ec5a5e044155053f"
+    },
+    {
+      "blockNumber": 36514834,
+      "txHash": "0x70a6de11b36166fdaed335f698ef83617bc9f2e9c4969c3a6302dc3e33e9c599",
+      "mandateHash": "0x2cddcf27ce8e0a9bca29ef985a0adb66bd1723f1a2c1b88f98314483b5c56a7b"
+    },
+    {
+      "blockNumber": 36514845,
+      "txHash": "0x1f3bd1313741a555f613d1272c878363a98549cde7c878d2a5d2f2961a8cdd6d",
+      "mandateHash": "0x2cddcf27ce8e0a9bca29ef985a0adb66bd1723f1a2c1b88f98314483b5c56a7b"
+    }
+  ],
+  "balances": {
+    "buyer": {
+      "address": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+      "balance": "9.3"
+    },
+    "datafeed": {
+      "address": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "balance": "1.0"
+    },
+    "newsagent": {
+      "address": "0x132fBc8DdC69aDDCE2C6C818a4e4F266afb2d9B0",
+      "balance": "0.45"
+    },
+    "analyst": {
+      "address": "0x36e590385deD94E77765007E4ebdcFE991569B76",
+      "balance": "0.75"
+    }
+  },
+  "dailySpent": {
+    "buyer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+    "today": {
+      "day": 20789,
+      "dateUtc": "2026-12-02",
+      "amount": "0.7"
+    },
+    "demoDay": {
+      "day": 20783,
+      "dateUtc": "2026-11-26",
+      "amount": "1.5"
+    }
+  },
+  "policy": {
+    "maxPerTx": "0.50",
+    "dailyCap": "5.00",
+    "allowedTokens": [
+      "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF"
+    ],
+    "allowedSellers": [
+      "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+      "0x132fBc8DdC69aDDCE2C6C818a4e4F266afb2d9B0",
+      "0x36e590385deD94E77765007E4ebdcFE991569B76"
+    ]
+  },
+  "demoReport": {
+    "runId": "brief-2026-12-02",
+    "purchases": [
+      {
+        "seller": "datafeed",
+        "amount": "0.1",
+        "txHash": "0x95468dd5fa795195e5bf1af2b1979604a76a68de840187a913c6173b6679dded",
+        "blockNumber": 36514822,
+        "mandateHash": "0xd8ff9969ec4f76ce853446c856d10d1ceec6ad31c39d99ec69b03f92b8bb69ed"
+      },
+      {
+        "seller": "newsagent",
+        "amount": "0.15",
+        "txHash": "0xd5be49222ff3d9e8773b3e3e6ccd5794281360b18758549181c846c6049faadf",
+        "blockNumber": 36514825,
+        "mandateHash": "0x9bf32d3030132ffffbd93ac6650bb2d8ca4ce899466a3364cb97d8351d4e4815"
+      },
+      {
+        "seller": "analyst",
+        "amount": "0.25",
+        "txHash": "0x896c4788a135dfc479b2c564f88103c9261c196425dbe42da90f4055e539c81c",
+        "blockNumber": 36514829,
+        "mandateHash": "0xbda03d2b9f9ad5fe8e0e2e4e77ee30f347936a910cb18b30c1504842d50f5004"
+      }
+    ],
+    "recurringTxHashes": [
+      "0x70a6de11b36166fdaed335f698ef83617bc9f2e9c4969c3a6302dc3e33e9c599",
+      "0x1f3bd1313741a555f613d1272c878363a98549cde7c878d2a5d2f2961a8cdd6d"
+    ],
+    "manualSettleTxHash": "0xe0d26250819ae99a1ce6c2d7251499e7b6ec382fc516715de92a764b821d2c23"
+  }
+}

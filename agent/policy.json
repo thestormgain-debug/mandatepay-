@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "maxPerTx": "0.50",
+  "dailyCap": "5.00",
+  "allowedTokens": [
+    "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF"
+  ],
+  "allowedSellers": [
+    "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+    "0x132fBc8DdC69aDDCE2C6C818a4e4F266afb2d9B0",
+    "0x36e590385deD94E77765007E4ebdcFE991569B76"
+  ],
+  "maxTermsTtlSeconds": 600,
+  "mandateTtlSeconds": 300
+}

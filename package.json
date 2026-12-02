@@ -1,0 +1,23 @@
+{
+  "name": "hsk-seoul",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node agent/demo.mjs",
+    "test": "node scripts/test-local.mjs",
+    "test:local": "node scripts/test-local.mjs",
+    "test:phase2": "node scripts/test-phase2.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.39"
+  },
+  "devDependencies": {
+    "hardhat": "^3.22.0"
+  },
+  "type": "module"
+}

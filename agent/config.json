@@ -1,0 +1,8 @@
+{
+  "network": "hsk-testnet",
+  "chainId": 133,
+  "rpc": "https://testnet.hsk.xyz",
+  "gateway": "0x5CdB3ba0Cea97379B3A0de33DD136907b60e4f4E",
+  "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+  "realUSDC": "0x8FE3cB719Ee4410E236Cd6b72ab1fCDC06eF53c6"
+}

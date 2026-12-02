@@ -1,0 +1,31 @@
+/* MandatePay dashboard — plain static CSS, no build step. */
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #0f1115; color: #e8eaf0; line-height: 1.5; }
+header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 28px; }
+h1 { font-size: 1.7rem; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; border-bottom: 1px solid #2a2f3a; padding-bottom: 6px; }
+.sub { color: #9aa3b2; margin: 0 0 12px; }
+.muted { color: #9aa3b2; font-size: 0.9rem; }
+code { background: #1c2029; padding: 1px 6px; border-radius: 4px; font-size: 0.85em; word-break: break-all; }
+a { color: #7fb5ff; }
+.banner { padding: 10px 14px; border-radius: 8px; font-size: 0.92rem; margin: 0 0 8px; }
+.banner.loading { background: #2a2f3a; }
+.banner.live { background: #12351f; border: 1px solid #2c7a45; }
+.banner.snapshot { background: #3a2f10; border: 1px solid #8a6d1d; }
+.banner.error { background: #3a1717; border: 1px solid #8a2f2f; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
+.card { background: #171a21; border: 1px solid #2a2f3a; border-radius: 10px; padding: 14px 16px; }
+.card h2 { margin: 0 0 6px; border: none; padding: 0; font-size: 0.95rem; color: #9aa3b2; }
+.big { font-size: 1.9rem; font-weight: 700; margin: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #2a2f3a; vertical-align: top; }
+th { color: #9aa3b2; font-weight: 600; }
+td.hash, th.hash { font-family: ui-monospace, monospace; font-size: 0.8rem; }
+.ok { color: #5fd68a; font-weight: 600; }
+section.honesty { background: #171a21; border: 1px solid #8a6d1d; border-radius: 10px; padding: 4px 18px 14px; margin-top: 28px; }
+section.honesty h2 { border: none; }
+footer { padding: 24px 20px 40px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+@media (max-width: 640px) { .big { font-size: 1.5rem; } table { font-size: 0.8rem; } }

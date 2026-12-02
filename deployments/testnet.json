@@ -1,0 +1,23 @@
+{
+  "network": "hsk-testnet",
+  "chainId": 133,
+  "rpc": "https://testnet.hsk.xyz",
+  "deployedAt": "2026-11-26T12:19:55.369Z",
+  "deployer": "0xFD365F4E62A4A6C697204081F30A3117777f8719",
+  "contracts": {
+    "TestUSDC": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+    "HSPGateway": "0x5CdB3ba0Cea97379B3A0de33DD136907b60e4f4E"
+  },
+  "realUSDC": "0x8FE3cB719Ee4410E236Cd6b72ab1fCDC06eF53c6",
+  "realUSDT": "0x372325443233fEbaC1F6998aC750276468c83CC6",
+  "manualSettle": {
+    "txHash": "0xe0d26250819ae99a1ce6c2d7251499e7b6ec382fc516715de92a764b821d2c23",
+    "blockNumber": 36254519,
+    "mandateHash": "0x3fbc54bd72132aa3072c158fb7c2e5b0cd755866994a62e2a9f2f1817a8fb509",
+    "payer": "0xa2078Ef79360d5C0A9Ba72159aC2118B0825B14D",
+    "payee": "0x107d7b77Df109E960F7e406c904E25530A6b2F1d",
+    "token": "0xA72eFFA36714dE6BbcDd35fF0464e0d0DB7CEAAF",
+    "amount": "0.10",
+    "verifiedAt": "2026-11-26T12:21:37.015Z"
+  }
+}
